@@ -15,7 +15,6 @@ Sample Superstore sales data (9,994 orders, 2014-2017) from Kaggle.
 Python (Pandas, Matplotlib, Seaborn), SQL, Power BI, Git/GitHub
 
 ## Dashboard
-![Dashboard](images/dashboard.png)
 
 ## Answers to the Business Questions
 1. **Regions and categories by profit:** West earns the most profit ($108K, 14.9% margin) and Central the least margin (7.9%). By category, Technology ($145K) and Office Supplies ($122K) earn the most, while Furniture earns only $18K on $742K of sales.
